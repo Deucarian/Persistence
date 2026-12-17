@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.persistence",
-  "displayName": "Deucarian Persistence",
+  "displayName": "KernKit Persistence",
   "samplePolicy": "compiled-example",
   "ownedCapabilities": [],
   "runtimeAssemblies": [
