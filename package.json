@@ -1,7 +1,7 @@
 {
   "name": "com.deucarian.persistence",
   "version": "0.2.0",
-  "displayName": "Deucarian Persistence",
+  "displayName": "KernKit Persistence",
   "description": "Versioned local document persistence with migrations, validation, atomic file writes, backups, and recovery.",
   "unity": "2021.3",
   "author": {
@@ -12,7 +12,7 @@
     "url": "https://github.com/Deucarian/Persistence.git"
   },
   "keywords": [
-    "deucarian",
+    "kernkit", "kernkits",
     "persistence",
     "save",
     "migration",
